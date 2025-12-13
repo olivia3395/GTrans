@@ -34,9 +34,6 @@ pip install torch_sparse-0.6.8-cp37-cp37m-linux_x86_64.whl
 pip install torch_cluster-1.5.8-cp37-cp37m-linux_x86_64.whl
 pip install torch-geometric==1.6.3
 ```
-
-> **Note**: If you are on a different CUDA / OS setup, you may need to download the correct wheels for `torch_scatter`, `torch_sparse`, etc.
-
 ---
 
 ## Dataset
