@@ -1,4 +1,4 @@
-````markdown
+
 # Transfer Learning on Edge Connecting Probability Estimation Under Graphon Model (NeurIPS'25)
 
 ![GTRANS Workflow](assets/gtrans_workflow.png)
