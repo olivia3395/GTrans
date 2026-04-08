@@ -85,7 +85,7 @@ Smooth $\mathbf{R}_t$ to extract target-specific structure while filtering noise
 
 $$\hat{P}_t = \hat{P}^{\text{trans2}}_t + \hat{P}^{\text{res}}_t$$
 
-> Both **GW** (sharper, preferred for smaller graphs) and **entropic GW (EGW)** (faster, preferred for large source graphs) are supported.
+Both **GW** (sharper, preferred for smaller graphs) and **entropic GW (EGW)** (faster, preferred for large source graphs) are supported.
 
 
 
