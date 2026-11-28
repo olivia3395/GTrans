@@ -110,17 +110,17 @@ Both **GW** (sharper, preferred for smaller graphs) and **entropic GW (EGW)** (f
 
 <div align="center">
 
-| Source | Target | GTRANS-GW | GTRANS-EGW | NS | USVT | Best Baseline |
-|:---|:---|:---:|:---:|:---:|:---:|:---:|
-| Reddit-B | IMDB-B | 76.30 ± 2.35 | **76.80 ± 1.52** | 72.90 | 73.85 | 75.30 (GWB) |
-| COLLAB | IMDB-B | 76.25 ± 2.06 | **77.50 ± 2.13** | 72.90 | 73.85 | 75.30 (GWB) |
-| Reddit-B | IMDB-M | 49.10 ± 1.33 | **51.27 ± 1.98** | 43.80 | 48.00 | 49.13 (SIGL) |
-| COLLAB | IMDB-M | **50.47 ± 1.42** | 50.23 ± 0.92 | 43.80 | 48.00 | 49.13 (SIGL) |
-| D&D | PROTEINS | **69.33 ± 2.55** | 68.52 ± 1.59 | 63.18 | 65.11 | 67.13 (SIGL) |
+| Source | Target | GTRANS-GW | GTRANS-EGW | NS | USVT | SAS | ICE |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Reddit-B | IMDB-B | 76.30 ± 2.35 | **76.80 ± 1.52** | 72.90 ± 2.10 | 73.85 ± 2.40 | 74.25 ± 1.93 | 74.30 ± 2.16 |
+| COLLAB | IMDB-B | 76.25 ± 2.06 | **77.50 ± 2.13** | 72.90 ± 2.10 | 73.85 ± 2.40 | 74.25 ± 1.93 | 74.30 ± 2.16 |
+| Reddit-B | IMDB-M | 49.10 ± 1.33 | **51.27 ± 1.98** | 43.80 ± 2.59 | 48.00 ± 2.93 | 44.10 ± 2.05 | 43.90 ± 1.27 |
+| COLLAB | IMDB-M | **50.47 ± 1.42** | 50.23 ± 0.92 | 43.80 ± 2.59 | 48.00 ± 2.93 | 44.10 ± 2.05 | 43.90 ± 1.27 |
+| D&D | PROTEINS | **69.33 ± 2.55** | 68.52 ± 1.59 | 63.18 ± 1.94 | 65.11 ± 2.21 | 65.25 ± 1.85 | 65.38 ± 1.84 |
 
 </div>
 
-GTRANS outperforms all baselines by **2–6 percentage points**, demonstrating that accurate graphon transfer directly improves downstream classification.
+Test accuracy (%, mean ± std over ten runs), as in Table 2 of the paper. In every setting the better GTRANS variant beats the strongest baseline by **2.5–4.0 points** (and all four baselines by 2.5–7.5 points), showing that accurate graphon transfer directly improves downstream classification.
 
 
 
