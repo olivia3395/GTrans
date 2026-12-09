@@ -20,9 +20,10 @@
 
 <br/>
 
-[![Paper](https://img.shields.io/badge/📄_Paper-NeurIPS_2025-blue?style=for-the-badge)](https://arxiv.org)
-[![Code](https://img.shields.io/badge/💻_Code-GitHub-black?style=for-the-badge)](https://github.com/olivia3395/GTRANS)
-[![Poster](https://img.shields.io/badge/🖼️_Poster-PDF-orange?style=for-the-badge)](#)
+[![Paper](https://img.shields.io/badge/📄_Paper-NeurIPS_2025-blue?style=for-the-badge)](https://arxiv.org/abs/2510.05527)
+[![Code](https://img.shields.io/badge/💻_Code-GitHub-black?style=for-the-badge)](https://github.com/olivia3395/GTrans)
+[![Poster](https://img.shields.io/badge/🖼️_Poster-PDF-orange?style=for-the-badge)](neurips_poster.pdf)
+[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-Collection-FFD21E?style=for-the-badge)](https://huggingface.co/collections/yuyaow/gtrans-neurips-2025-6b18c5459b2b8cd8e2de28a6)
 
 </div>
 
